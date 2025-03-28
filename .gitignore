@@ -1,3 +1,6 @@
+.direnv
+.envrc
+
 target/
 itm.txt
 *.swp
